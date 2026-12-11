@@ -1,0 +1,3 @@
+AI USE DISCLOSURE
+
+ChatGPT was used as a learning aid to improve grammar, correct sentence structure, and clarify difficult wording throughout the activity. It was also used for assistance in organizing explanations and checking preliminary hand calculations. DOE Workbench was also used to perform the required Design of Experiments analyses, generate statistical results, and produce diagnostic plots for the four cases. All submitted calculations, statistical results, and interpretations are the student's responsibility and must be independently checked and verified.
